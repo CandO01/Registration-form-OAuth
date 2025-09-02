@@ -1,0 +1,15 @@
+/* Background */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e6f9f0, #d0f0e6);
+  margin: 0;
+  padding: 0;
+}
+
+.star{
+  width: 200px;
+  height: 200px;
+}
+.star.filled{
+  color: orangered;
+}
